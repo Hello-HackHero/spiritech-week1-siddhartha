@@ -79,8 +79,9 @@ tasks load. A free Render service may take about a minute to wake up.
 
 ## Live URLs
 
-- Frontend: _to add after Vercel deploy_
-- API health: _to add after Render deploy_ (`/health`)
+- Frontend: https://spiritech-week1-siddhartha-smoky.vercel.app
+- API health: https://spiritech-week1-api-siddhartha.onrender.com/health
+- API tasks: https://spiritech-week1-api-siddhartha.onrender.com/api/tasks
 
 ## Git workflow used
 
