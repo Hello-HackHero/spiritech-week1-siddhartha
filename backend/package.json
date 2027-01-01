@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.21.2"},"description":"Week 1 mini API for Spiritech internship - health and tasks endpoints","license":"ISC","main":"server.js","name":"spiritech-week1-backend","scripts":{"start":"node server.js"},"version":"1.0.0"}
