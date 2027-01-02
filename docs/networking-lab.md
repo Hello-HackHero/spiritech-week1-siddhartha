@@ -130,3 +130,16 @@ Screenshots: `../screenshots/lighthouse-mobile.png`,
   MIME-sniffing and script-injection risk.
 - Email authentication exists (SPF + DMARC) but DMARC `p=none` only
   monitors; moving to `p=quarantine`/`p=reject` would enforce it.
+
+## 7. Final evidence recheck — 2 January 2027
+
+Rechecked https://spiritech.in on 2 January 2027:
+
+- HTML size: 217015 bytes
+- Time to first byte (TTFB): 0.91 s
+- Total time: 1.86 s
+- TLS: TLS 1.3, Let's Encrypt certificate
+
+
+
+
